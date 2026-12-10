@@ -1,0 +1,28 @@
+{
+  "task": "regression",
+  "target": "Health Score (0-100)",
+  "model": "Polynomial Ridge Regression (degree 2)",
+  "n_samples": 500,
+  "n_train": 400,
+  "n_test": 100,
+  "r2": 0.9351,
+  "mae": 4.33,
+  "rmse": 5.18,
+  "features": [
+    {
+      "name": "runtime_hours",
+      "label": "Runtime Hours",
+      "type": "number",
+      "min": 100,
+      "max": 20000
+    }
+  ],
+  "importances": [
+    {
+      "name": "runtime_hours",
+      "label": "Runtime Hours",
+      "importance": 1.0
+    }
+  ],
+  "dataset": "synthetic domain data generated from the specification"
+}
